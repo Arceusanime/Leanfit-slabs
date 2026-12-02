@@ -1,0 +1,328 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_N7wcC4": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_k9W7EL": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Who We Are</strong>",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_k9W7EL"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/ChatGPT_Image_Jan_9_2026_at_10_49_10_PM.png",
+        "image_overlay_opacity": 40,
+        "image_height": "small",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-52cf5ff5-4e34-45b0-9f41-0451896f126b",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "rich_text_WUKzLQ": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_zX7LEL": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Raising the standard of Indian Activewear and Athleisure Essentials",
+            "heading_size": "h2"
+          }
+        },
+        "text_adNbdw": {
+          "type": "text",
+          "settings": {
+            "text": "<p>LeanFit is a modern Indian performance-lifestyle brand built on one principle: never settle for average.</p><p>We started LeanFit with a simple idea: Create elevated activewear and premium athleisure essentials designed to move with you, from gym sessions and morning runs to airport lounges, long workdays, and late night drives.</p><p>We don’t follow trends. We build timeless silhouettes, precision fits, and premium fabrics that look sharp, feel elite, and perform under pressure.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_zX7LEL",
+        "text_adNbdw"
+      ],
+      "custom_css": [],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-4",
+        "full_width": true,
+        "padding_top": 16,
+        "padding_bottom": 40
+      }
+    },
+    "rich_text_zgm6kh": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_Ub77A7": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Built Beyond Good Enough</strong>",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_Ub77A7"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-4",
+        "full_width": true,
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "rich_text_7PLwxm": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_m8pQGz": {
+          "type": "heading",
+          "settings": {
+            "heading": "",
+            "heading_size": "h1"
+          }
+        },
+        "text_gkycEm": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Built Beyond Good Enough is not a tagline. It’s our operating system.</p><p>From fabric selection and fit engineering to stitching, finishing, and wear-testing, every LeanFit product is built to exceed industry standards.</p>"
+          }
+        },
+        "text_yMLj7E": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We obsess over:<br/>• Fit that enhances your physique<br/>• Fabrics that perform and last<br/>• Construction that doesn’t break down<br/>• Designs that stay relevant for years</p>"
+          }
+        },
+        "text_Q8UXpe": {
+          "type": "text",
+          "settings": {
+            "text": "<p>If a product doesn’t meet our bar, it never reaches you.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_m8pQGz",
+        "text_gkycEm",
+        "text_yMLj7E",
+        "text_Q8UXpe"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "left",
+        "color_scheme": "scheme-4",
+        "full_width": true,
+        "padding_top": 0,
+        "padding_bottom": 52
+      }
+    },
+    "rich_text_AraLfE": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_4ciY3T": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>What We Build</strong>",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_4ciY3T"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-4",
+        "full_width": true,
+        "padding_top": 16,
+        "padding_bottom": 16
+      }
+    },
+    "multirow_FJQTr9": {
+      "type": "multirow",
+      "blocks": {
+        "row_k6mG8J": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/Website_374eae9d-6db0-4c19-9855-8e88f2cd1492.png",
+            "caption": "",
+            "heading": "<strong>Performance Wear</strong>",
+            "text": "<p>Training tees, joggers and shorts engineered for movement, breathability, and durability.</p>",
+            "button_label": "Shop Now",
+            "button_link": "shopify://collections/all"
+          }
+        },
+        "row_Brt7ic": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_Jan_13_2026_at_12_58_42_PM.png",
+            "caption": "",
+            "heading": "<strong>Athleisure Essentials</strong>",
+            "text": "<p>Sweatpants, cord sets, lifestyle tees, refined silhouettes for everyday wear.</p>",
+            "button_label": "Shop Now",
+            "button_link": "shopify://collections/all"
+          }
+        },
+        "row_r3dXL4": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_Jan_13_2026_at_12_59_49_PM.png",
+            "caption": "",
+            "heading": "<strong>Travel and Daily Wear</strong>",
+            "text": "<p>Minimal, premium pieces built for long days, long flights, and life on the move.</p>",
+            "button_label": "Shop Now",
+            "button_link": "shopify://collections/all"
+          }
+        }
+      },
+      "block_order": [
+        "row_k6mG8J",
+        "row_Brt7ic",
+        "row_r3dXL4"
+      ],
+      "name": "t:sections.multirow.presets.name",
+      "settings": {
+        "image_height": "medium",
+        "desktop_image_width": "small",
+        "image_layout": "alternate-left",
+        "heading_size": "h2",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "center",
+        "section_color_scheme": "scheme-4",
+        "row_color_scheme": "scheme-4",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_KqkNY6": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_B7WNiL": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Our Design Philosophy</strong>",
+            "heading_size": "h2"
+          }
+        },
+        "text_emYrYb": {
+          "type": "text",
+          "settings": {
+            "text": "<p>LeanFit is built for:</p><ul><li> People who live in motion</li><li>People who train before/after work</li><li>People who travel</li><li>People who build, hustle, and push every day</li></ul><p><em>Our designs move seamlessly from gym to street, from workout to workday, from travel to training</em></p><p><em><strong>One wardrobe. Every moment.</strong></em></p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_B7WNiL",
+        "text_emYrYb"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/ChatGPT_Image_Jan_12_2026_at_06_18_09_PM.png",
+        "height": "small",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "scheme-4",
+        "color_scheme": "scheme-4",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_bQAjQE": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_aexU6C": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Welcome to a higher standard</strong>",
+            "heading_size": "h1"
+          }
+        },
+        "text_tFzV7t": {
+          "type": "text",
+          "settings": {
+            "text": ""
+          }
+        },
+        "button_fHycfE": {
+          "type": "button",
+          "settings": {
+            "button_label": "Explore LeanFit",
+            "button_link": "shopify://collections/all",
+            "button_style_secondary": true,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_aexU6C",
+        "text_tFzV7t",
+        "button_fHycfE"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-4",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_N7wcC4",
+    "rich_text_WUKzLQ",
+    "rich_text_zgm6kh",
+    "rich_text_7PLwxm",
+    "rich_text_AraLfE",
+    "multirow_FJQTr9",
+    "image_with_text_KqkNY6",
+    "rich_text_bQAjQE"
+  ]
+}

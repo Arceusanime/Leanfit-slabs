@@ -1,0 +1,83 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-list-collections",
+      "disabled": true,
+      "settings": {
+        "title": "Collections",
+        "sort": "alphabetical",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "columns_mobile": "2"
+      }
+    },
+    "collection_list_KWQx68": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_Fmmyee": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "all-black"
+          }
+        },
+        "featured_collection_xXytRA": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "featured-products"
+          }
+        },
+        "featured_collection_UcPBTR": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "leanfit-performance-training-tees"
+          }
+        },
+        "featured_collection_wTYTUf": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "leanfit-core-athleisure-cord-set"
+          }
+        },
+        "featured_collection_8gi9fJ": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "leanfit-core-performance-shorts"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_Fmmyee",
+        "featured_collection_xXytRA",
+        "featured_collection_UcPBTR",
+        "featured_collection_wTYTUf",
+        "featured_collection_8gi9fJ"
+      ],
+      "name": "t:sections.collection-list.presets.name",
+      "settings": {
+        "title": "Collections",
+        "heading_size": "h1",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "color_scheme": "scheme-4",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "collection_list_KWQx68"
+  ]
+}
